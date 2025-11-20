@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "axios": "^1.13.2",
+    "express": "^5.1.0"
+  },
+  "name": "dist.programmimg",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "dev2": "node --watch index2.js",
+    "dev3": "node --watch index3.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
